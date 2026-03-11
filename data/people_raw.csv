@@ -1,0 +1,9 @@
+name,email,phone,city
+Alice Zhang,ALICE@example.com,(555) 123-4567,new york
+alice   zhang,alice@example.com,5551234567,New   York
+Bob Stone,bob.stone@example.com,555-234-5678,boston
+Robert Stone,bob.stone@example.com,5552345678,Boston
+Chloe Kim,chloe@example.com,555 999 0000,seattle
+Chloé  Kim,chloe@example.com,5559990000,Seattle
+Derek Lee,derek@example.com,+1 (555) 777-8888,San Francisco
+

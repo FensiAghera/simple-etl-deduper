@@ -1,0 +1,4 @@
+input=7
+kept=4
+exact_dupes=0
+near_dupes=3
